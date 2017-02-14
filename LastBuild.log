@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.1.28.0" projectFile="C:\Users\SASCHA\Documents\jo.shfbproj" started="14.02.2017 21:19:35">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
+Locating components in the following folder(s):
+    C:\Users\SASCHA\Documents
+    C:\ProgramData\EWSoftware\Sandcastle Help File Builder\Components and Plug-Ins\
+    C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
+Using framework reflection data for &#39;.NET Framework 4.0&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
+Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+-------------------------------
+Clearing any prior web/markdown output...
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: C:\Users\SASCHA\Documents\IotaApi.XML
+Source: C:\Users\SASCHA\Documents\Visual Studio 2015\Projects\IotaCSharpApi\IotaCSharpApi\bin\Debug\IotaApi.dll
+    Found assembly &#39;C:\Users\SASCHA\Documents\Visual Studio 2015\Projects\IotaCSharpApi\IotaCSharpApi\bin\Debug\IotaApi.dll&#39;
+
+References to include (excluding framework assemblies):
+    Newtonsoft.Json
+    RestSharp
+
+Copying XML comments files
+    C:\Users\SASCHA\Documents\IotaApi.XML -&gt; C:\Users\SASCHA\Documents\Help\Working\IotaApi.XML
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (en-US, English (United States))...
+    Last step completed in 00:00:00.0156
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00.0156
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
+Build started 14.02.2017 21:19:40.
+Project &quot;C:\Users\SASCHA\Documents\Help\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+PrepareForBuild:
+  Creating directory &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 3 dependency assemblies.
+  Wrote information on 6 namespaces, 62 types, and 302 members
+  Copying file from &quot;reflection.org&quot; to &quot;reflection.all&quot;.
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
+Done Building Project &quot;C:\Users\SASCHA\Documents\Help\Working\GenerateRefInfo.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:04.75
+    Last step completed in 00:00:05.8256
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
+Build started 14.02.2017 21:19:46.
+Project &quot;C:\Users\SASCHA\Documents\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+TransformManifest:
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
+  Copying file from &quot;reflection.xml&quot; to &quot;reflection.nofilenames&quot;.
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name M_Iota_Lib_CSharp_Api_IotaApi__ctor_1 generated for M:Iota.Lib.CSharp.Api.IotaApi.#ctor(System.String,System.Int32,Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Exception_InvalidBundleException__ctor_1 generated for M:Iota.Lib.CSharp.Api.Exception.InvalidBundleException.#ctor(System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Exception_NotEnoughBalanceException__ctor_1 generated for M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.Int64,System.Int64)
+    Unique name M_Iota_Lib_CSharp_Api_Exception_NotEnoughBalanceException__ctor_2 generated for M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle__ctor_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.#ctor(System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Transaction},System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle_CompareTo_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.CompareTo(System.Object)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle_finalize_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.finalize(Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_1 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String,Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_2 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String,System.String,System.String,System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_bytes_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_copyTrits_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.String,System.Int32[])
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_trits_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_trytes_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Curl_Absorb_1 generated for M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Curl_Squeeze_1 generated for M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_ICurl_Absorb_1 generated for M:Iota.Lib.CSharp.Api.Utils.ICurl.Absorb(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_ICurl_Squeeze_1 generated for M:Iota.Lib.CSharp.Api.Utils.ICurl.Squeeze(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_IotaUnitConverter_ConvertUnits_1 generated for M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.ConvertUnits(System.Int64,Iota.Lib.CSharp.Api.Utils.IotaUnits,Iota.Lib.CSharp.Api.Utils.IotaUnits)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Signing__ctor_1 generated for M:Iota.Lib.CSharp.Api.Utils.Signing.#ctor(Iota.Lib.CSharp.Api.Utils.ICurl)
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
+Done Building Project &quot;C:\Users\SASCHA\Documents\Help\Working\TransformManifest.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:04.04
+    Last step completed in 00:00:05.1967
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00.1094
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
+Build started 14.02.2017 21:19:52.
+Project &quot;C:\Users\SASCHA\Documents\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+GenerateIntermediateTOC:
+  XslTransform (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
+Done Building Project &quot;C:\Users\SASCHA\Documents\Help\Working\GenerateIntermediateTOC.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:02.32
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:03.5410
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00.5498
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+C:\Users\SASCHA\Documents\Help\Working\sandcastle.config
+  Updating reference topic configurations.
+  No conceptual content.  Removing conceptual content components.
+    Last step completed in 00:00:00.0312
+</buildStep>
+<buildStep step="BuildTopics">
+Building help topics...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildTopics.proj]
+Build started 14.02.2017 21:19:56.
+Project &quot;C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj&quot; on node 1 (default targets).
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+BuildTopics:
+  BuildAssembler (v2017.1.28.0)
+  Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
+  Loading configuration...
+  Processing topics...
+BuildAssembler : warning : ShowMissingComponent: [N:Iota.Lib.CSharp.Api] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.BundlesFromAddresses(System.String[],System.Boolean)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.BundlesFromAddresses(System.String[],System.Boolean)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.BundlesFromAddresses(System.String[],System.Boolean)] Missing &lt;param name=&quot;addresses&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.BundlesFromAddresses(System.String[],System.Boolean)] Missing &lt;param name=&quot;inclusionStates&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionObjects(System.String[])] Missing &lt;param name=&quot;input&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionObjectsByBundle(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionObjectsByBundle(System.String[])] Missing &lt;param name=&quot;input&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionsByAddresses(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionsByApprovees(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionsByBundles(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.FindTransactionsByDigests(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.GetInputs(System.String,System.Int32,System.Int32,System.Int64)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.GetLatestInclusion(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.GetTransactionsObjects(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.GetTransfers(System.String,System.Nullable{System.Int32},System.Nullable{System.Int32},System.Boolean)] Missing &lt;param name=&quot;start&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.GetTransfers(System.String,System.Nullable{System.Int32},System.Nullable{System.Int32},System.Boolean)] Missing &lt;param name=&quot;end&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.PrepareTransfers(System.String,Iota.Lib.CSharp.Api.Model.Transfer[],System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},System.String)] Missing &lt;param name=&quot;transfers&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.PrepareTransfers(System.String,Iota.Lib.CSharp.Api.Model.Transfer[],System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},System.String)] Missing &lt;param name=&quot;inputs&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.ReplayBundle(System.String,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.SendTransfer(System.String,System.Int32,System.Int32,Iota.Lib.CSharp.Api.Model.Transfer[],Iota.Lib.CSharp.Api.Model.Input[],System.String)] Missing &lt;param name=&quot;minWeightMagnitude&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaApi.SendTrytes(System.String[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.BroadcastTransactions(System.Collections.Generic.List{System.String})] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.FindTransactions(System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String})] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.GetInclusionStates(System.String[],System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.GetInclusionStates(System.String[],System.String[])] Missing &lt;param name=&quot;milestone&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.GetTrytes(System.String[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.InterruptAttachingToTangle] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.IotaCoreApi.StoreTransactions(System.Collections.Generic.List{System.String})] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Iota.Lib.CSharp.Api.Core] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Core.ErrorResponse] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Iota.Lib.CSharp.Api.Core.ErrorResponse.Error] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Core.GenericIotaCoreApi.Request``2(``0)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Iota.Lib.CSharp.Api.Core.GetNeighborsResponse.Neighbors] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Iota.Lib.CSharp.Api.Core.GetNodeInfoResponse.JreVersion] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Core.IGenericIotaCoreApi.Request``2(``0)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : SharedContentComponent: [T:Iota.Lib.CSharp.Api.Core.IotaRequest] Missing shared content item. Tag: &#39;include&#39;; Id:&#39;text_moreInheritance&#39;. [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : SharedContentComponent: [T:Iota.Lib.CSharp.Api.Core.IotaResponse] Missing shared content item. Tag: &#39;include&#39;; Id:&#39;text_moreInheritance&#39;. [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Iota.Lib.CSharp.Api.Exception] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Exception.IllegalAccessError] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Exception.InvalidAddressException] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Exception.InvalidAddressException.#ctor(System.String)] Missing &lt;param name=&quot;address&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Exception.InvalidBundleException] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Exception.InvalidBundleException.#ctor(System.String)] Missing &lt;param name=&quot;message&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.Int64,System.Int64)] Missing &lt;param name=&quot;totalBalance&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.Int64,System.Int64)] Missing &lt;param name=&quot;totalValue&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.String)] Missing &lt;param name=&quot;message&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Iota.Lib.CSharp.Api.Model] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addEntry(System.Int32,System.String,System.Int64,System.String,System.Int64)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addEntry(System.Int32,System.String,System.Int64,System.String,System.Int64)] Missing &lt;param name=&quot;signatureMessageLength&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addEntry(System.Int32,System.String,System.Int64,System.String,System.Int64)] Missing &lt;param name=&quot;address&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addEntry(System.Int32,System.String,System.Int64,System.String,System.Int64)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addEntry(System.Int32,System.String,System.Int64,System.String,System.Int64)] Missing &lt;param name=&quot;tag&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addEntry(System.Int32,System.String,System.Int64,System.String,System.Int64)] Missing &lt;param name=&quot;timestamp&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addTrytes(System.Collections.Generic.List{System.String})] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.addTrytes(System.Collections.Generic.List{System.String})] Missing &lt;param name=&quot;signatureFragments&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.CompareTo(System.Object)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.CompareTo(System.Object)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.CompareTo(System.Object)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.finalize] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.finalize(Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.finalize(Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;customCurl&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.normalizedBundle(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.normalizedBundle(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Bundle.normalizedBundle(System.String)] Missing &lt;param name=&quot;bundleHash&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.getAddress] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.getAddress] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.getSignatureFragments] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.getSignatureFragments] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.setAddress(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.setAddress(System.String)] Missing &lt;param name=&quot;address&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.setSignatureFragments(System.Collections.Generic.List{System.String})] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Signature.setSignatureFragments(System.Collections.Generic.List{System.String})] Missing &lt;param name=&quot;signatureFragments&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Transaction.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Transaction.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Transaction.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Transaction.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;param name=&quot;data&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Transaction.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;param name=&quot;startIndex&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Model.Transaction.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;param name=&quot;endIndex&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Iota.Lib.CSharp.Api.Utils] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Constants.EMPTY_HASH] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Constants.SEED_LENGTH_MAX] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Constants.TRYTE_ALPHABET] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;offset&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.bytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;size&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.Int64,System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.Int64,System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.Int64,System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;destination&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.Int64,System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;offset&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.Int64,System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;size&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.String,System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.String,System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.String,System.Int32[])] Missing &lt;param name=&quot;input&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.copyTrits(System.String,System.Int32[])] Missing &lt;param name=&quot;destination&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.getTrits(System.SByte[],System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.getTrits(System.SByte[],System.Int32[])] Missing &lt;param name=&quot;bytes&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.getTrits(System.SByte[],System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.increment(System.Int32[],System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.increment(System.Int32[],System.Int32)] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.increment(System.Int32[],System.Int32)] Missing &lt;param name=&quot;size&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.longValue(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.longValue(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.longValue(System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Converter.MAX_TRIT_VALUE] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Converter.MIN_TRIT_VALUE] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Converter.NUMBER_OF_TRITS_IN_A_BYTE] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Converter.NUMBER_OF_TRITS_IN_A_TRYTE] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Converter.RADIX] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.transactionTrytes(Iota.Lib.CSharp.Api.Model.Transaction)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.transactionTrytes(Iota.Lib.CSharp.Api.Model.Transaction)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.transactionTrytes(Iota.Lib.CSharp.Api.Model.Transaction)] Missing &lt;param name=&quot;trx&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String)] Missing &lt;param name=&quot;trytes&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String,System.Int32)] Missing &lt;param name=&quot;trytes&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trits(System.String,System.Int32)] Missing &lt;param name=&quot;length&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tritsString(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tritsString(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tritsString(System.String)] Missing &lt;param name=&quot;trytes&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Converter.TRYTE_ALPHABET] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;offset&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.trytes(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;size&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tryteValue(System.Int32[],System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tryteValue(System.Int32[],System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tryteValue(System.Int32[],System.Int32)] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.tryteValue(System.Int32[],System.Int32)] Missing &lt;param name=&quot;offset&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.value(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.value(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Converter.value(System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;offset&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;length&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Clone] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Clone] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Iota.Lib.CSharp.Api.Utils.Curl.HASH_LENGTH] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Reset] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Reset] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[])] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;trits&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;offset&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;length&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Iota.Lib.CSharp.Api.Utils.Curl.State] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Transform] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Curl.Transform] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Absorb(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Absorb(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Clone] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Reset] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Squeeze(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Squeeze(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.ICurl.Transform] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Utils.IllegalStateException] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IllegalStateException.#ctor(System.String)] Missing &lt;param name=&quot;invalidSeed&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ResolveReferenceLinksComponent: [T:Iota.Lib.CSharp.Api.Utils.InputValidator] Unknown reference link target &#39;F:Iota.Lib.CSharp.Api.Utils.Constants.TryteAlphabet&#39;. [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ResolveReferenceLinksComponent: [Methods.T:Iota.Lib.CSharp.Api.Utils.InputValidator] Unknown reference link target &#39;F:Iota.Lib.CSharp.Api.Utils.Constants.TryteAlphabet&#39;. [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.CheckAddress(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.CheckSeed(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.CheckSeed(System.String)] Missing &lt;param name=&quot;seed&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTransfersArray(Iota.Lib.CSharp.Api.Model.Transfer)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTransfersArray(Iota.Lib.CSharp.Api.Model.Transfer)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTransfersArray(Iota.Lib.CSharp.Api.Model.Transfer)] Missing &lt;param name=&quot;transfer&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTransfersCollectionCorrect(System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Transfer})] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTransfersCollectionCorrect(System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Transfer})] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTransfersCollectionCorrect(System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Transfer})] Missing &lt;param name=&quot;transfers&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ResolveReferenceLinksComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.IsTrytes(System.String,System.Int32)] Unknown reference link target &#39;F:Iota.Lib.CSharp.Api.Utils.Constants.TryteAlphabet&#39;. [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.isValue(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.isValue(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.isValue(System.String)] Missing &lt;param name=&quot;value&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.InputValidator.PadSeedIfNecessary(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Utils.IotaApiException] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiException.#ctor(System.String)] Missing &lt;param name=&quot;error&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Utils.IotaApiUtils] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.NewAddress(System.String,System.Int32,System.Boolean,Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.NewAddress(System.String,System.Int32,System.Boolean,Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;seed&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.NewAddress(System.String,System.Int32,System.Boolean,Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;index&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.NewAddress(System.String,System.Int32,System.Boolean,Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;checksum&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.NewAddress(System.String,System.Int32,System.Boolean,Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;curl&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;seed&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;inputs&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;bundle&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;signatureFragments&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.signInputsAndReturn(System.String,System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Input},Iota.Lib.CSharp.Api.Model.Bundle,System.Collections.Generic.List{System.String},Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;curl&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;param name=&quot;data&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaApiUtils.SubArray``1(``0[],System.Int32,System.Int32)] Missing &lt;param name=&quot;length&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.ConvertUnits(System.Int64,Iota.Lib.CSharp.Api.Utils.IotaUnits)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.ConvertUnits(System.Int64,Iota.Lib.CSharp.Api.Utils.IotaUnits)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.ConvertUnits(System.Int64,Iota.Lib.CSharp.Api.Utils.IotaUnits)] Missing &lt;param name=&quot;amount&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.ConvertUnits(System.Int64,Iota.Lib.CSharp.Api.Utils.IotaUnits)] Missing &lt;param name=&quot;toUnit&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.findOptimalIotaUnitToDisplay(System.Int64)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.findOptimalIotaUnitToDisplay(System.Int64)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.IotaUnitConverter.findOptimalIotaUnitToDisplay(System.Int64)] Missing &lt;param name=&quot;amount&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ResolveReferenceLinksComponent: [T:Iota.Lib.CSharp.Api.Utils.IotaUnits] Unknown reference link target &#39;F:Iota.Lib.CSharp.Api.Utils.IotaUnits.None&#39;. [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Utils.Signing] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.#ctor(Iota.Lib.CSharp.Api.Utils.ICurl)] Missing &lt;param name=&quot;curl&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Address(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Address(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Address(System.Int32[])] Missing &lt;param name=&quot;digests&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;normalizedBundleFragment&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digest(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;signatureFragment&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digests(System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digests(System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Digests(System.Int32[])] Missing &lt;param name=&quot;key&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;seed&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;index&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.Key(System.Int32[],System.Int32,System.Int32)] Missing &lt;param name=&quot;length&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.signatureFragment(System.Int32[],System.Int32[])] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.signatureFragment(System.Int32[],System.Int32[])] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.signatureFragment(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;normalizedBundleFragment&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.signatureFragment(System.Int32[],System.Int32[])] Missing &lt;param name=&quot;keyFragment&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceColumn``1(``0[0:,0:],System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceColumn``1(``0[0:,0:],System.Int32)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceColumn``1(``0[0:,0:],System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceColumn``1(``0[0:,0:],System.Int32)] Missing &lt;param name=&quot;array&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceColumn``1(``0[0:,0:],System.Int32)] Missing &lt;param name=&quot;column&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceRow``1(``0[0:,0:],System.Int32)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceRow``1(``0[0:,0:],System.Int32)] Missing &lt;typeparam name=&quot;T&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceRow``1(``0[0:,0:],System.Int32)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceRow``1(``0[0:,0:],System.Int32)] Missing &lt;param name=&quot;array&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.SliceRow``1(``0[0:,0:],System.Int32)] Missing &lt;param name=&quot;row&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.validateSignatures(System.String,System.String[],System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.validateSignatures(System.String,System.String[],System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.validateSignatures(System.String,System.String[],System.String)] Missing &lt;param name=&quot;expectedAddress&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.validateSignatures(System.String,System.String[],System.String)] Missing &lt;param name=&quot;signatureFragments&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Signing.validateSignatures(System.String,System.String[],System.String)] Missing &lt;param name=&quot;bundleHash&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.TrytesConverter.toString(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.TrytesConverter.toString(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.TrytesConverter.toString(System.String)] Missing &lt;param name=&quot;inputTrytes&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.TrytesConverter.toTrytes(System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.TrytesConverter.toTrytes(System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.TrytesConverter.toTrytes(System.String)] Missing &lt;param name=&quot;inputString&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Iota.Lib.CSharp.Api.Utils.Rest] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [T:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseAsync``1(System.Uri,System.String,System.Action{``0})] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseAsync``1(System.Uri,System.String,System.Action{``0})] Missing &lt;typeparam name=&quot;TResponse&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseAsync``1(System.Uri,System.String,System.Action{``0})] Missing &lt;param name=&quot;uri&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseAsync``1(System.Uri,System.String,System.Action{``0})] Missing &lt;param name=&quot;data&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseAsync``1(System.Uri,System.String,System.Action{``0})] Missing &lt;param name=&quot;callback&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseSync``1(System.Uri,System.String)] Missing &lt;summary&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseSync``1(System.Uri,System.String)] Missing &lt;typeparam name=&quot;TResponse&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseSync``1(System.Uri,System.String)] Missing &lt;returns&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseSync``1(System.Uri,System.String)] Missing &lt;param name=&quot;uri&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Iota.Lib.CSharp.Api.Utils.Rest.JsonWebClient.GetPOSTResponseSync``1(System.Uri,System.String)] Missing &lt;param name=&quot;data&quot;/&gt; documentation [C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj]
+  Processed 477 topic(s)
+  276 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 3 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 2 of 30.
+  SaveComponent: Waiting for the document writer task to finish (99 Markdown API file(s) remaining)...
+Done Building Project &quot;C:\Users\SASCHA\Documents\Help\Working\BuildTopics.proj&quot; (default targets).
+
+Build succeeded.
+
+Time Elapsed 00:00:40.03
+    Last step completed in 00:00:41.3363
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+    Last step completed in 00:00:00.0270
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\media\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\Users\SASCHA\Documents\Help\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00.2034
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="GenerateHelpProject">
+Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
+    Last step completed in 00:00:00.0000
+</buildStep>
+<buildStep step="CompilingHelpFile">
+Generating markdown content...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateMarkdownContent.proj]
+Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+  Finished generating 477 topics
+  Copying content to output folder...
+  Copied 500 files
+  Finished copying 520 files
+    Last step completed in 00:00:12.5833
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 14.02.2017 21:20:49.  Total time: 00:01:14.0433
+
+</buildStep>
+</shfbBuild>

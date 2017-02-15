@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.1.28.0" projectFile="C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\SandcastleHelpFileBuilder.shfbproj" started="15.02.2017 20:28:31">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2017.1.28.0" projectFile="C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\SandcastleHelpFileBuilder.shfbproj" started="15.02.2017 20:52:00">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -23,16 +23,16 @@ Copying XML comments files
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0690
+    Last step completed in 00:00:00.0340
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0380
+    Last step completed in 00:00:00.0090
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateRefInfo.proj]
-Build started 15.02.2017 20:28:34.
+Build started 15.02.2017 20:52:02.
 Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 PrepareForBuild:
@@ -53,13 +53,13 @@ Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi
 
 Build succeeded.
 
-Time Elapsed 00:00:02.74
-    Last step completed in 00:00:03.3364
+Time Elapsed 00:00:02.66
+    Last step completed in 00:00:03.1090
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - TransformManifest.proj]
-Build started 15.02.2017 20:28:37.
+Build started 15.02.2017 20:52:05.
 Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 TransformManifest:
@@ -76,6 +76,22 @@ TransformManifest:
   Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+    Unique name M_Iota_Lib_CSharp_Api_IotaApi__ctor_1 generated for M:Iota.Lib.CSharp.Api.IotaApi.#ctor(System.String,System.Int32,Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Exception_NotEnoughBalanceException__ctor_1 generated for M:Iota.Lib.CSharp.Api.Exception.NotEnoughBalanceException.#ctor(System.Int64)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle__ctor_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.#ctor(System.Collections.Generic.List{Iota.Lib.CSharp.Api.Model.Transaction},System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Bundle_FinalizeBundle_1 generated for M:Iota.Lib.CSharp.Api.Model.Bundle.FinalizeBundle(Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_1 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_2 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String,Iota.Lib.CSharp.Api.Utils.ICurl)
+    Unique name M_Iota_Lib_CSharp_Api_Model_Transaction__ctor_3 generated for M:Iota.Lib.CSharp.Api.Model.Transaction.#ctor(System.String,System.String,System.String,System.String)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_CopyTrits_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.CopyTrits(System.String,System.Int32[])
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_ToBytes_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.ToBytes(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_ToTrits_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.ToTrits(System.String,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Converter_ToTrytes_1 generated for M:Iota.Lib.CSharp.Api.Utils.Converter.ToTrytes(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Curl_Absorb_1 generated for M:Iota.Lib.CSharp.Api.Utils.Curl.Absorb(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Curl_Squeeze_1 generated for M:Iota.Lib.CSharp.Api.Utils.Curl.Squeeze(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_ICurl_Absorb_1 generated for M:Iota.Lib.CSharp.Api.Utils.ICurl.Absorb(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_ICurl_Squeeze_1 generated for M:Iota.Lib.CSharp.Api.Utils.ICurl.Squeeze(System.Int32[],System.Int32,System.Int32)
+    Unique name M_Iota_Lib_CSharp_Api_Utils_Signing__ctor_1 generated for M:Iota.Lib.CSharp.Api.Utils.Signing.#ctor(Iota.Lib.CSharp.Api.Utils.ICurl)
   XslTransform (v2017.1.28.0)
   Copyright &#184; 2006-2017, Microsoft Corporation, All Rights Reserved.
   Portions Copyright &#184; 2006-2016, Eric Woodruff, All Rights Reserved.
@@ -84,26 +100,26 @@ Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi
 
 Build succeeded.
 
-Time Elapsed 00:00:02.52
-    Last step completed in 00:00:02.9510
+Time Elapsed 00:00:02.31
+    Last step completed in 00:00:02.7990
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.1811
+    Last step completed in 00:00:00.0910
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
 No additional content to copy
-    Last step completed in 00:00:00.0090
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
-    Last step completed in 00:00:00.0040
+    Last step completed in 00:00:00.0000
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 15.02.2017 20:28:40.
+Build started 15.02.2017 20:52:08.
 Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 GenerateIntermediateTOC:
@@ -115,26 +131,26 @@ Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi
 
 Build succeeded.
 
-Time Elapsed 00:00:00.42
+Time Elapsed 00:00:00.46
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.7866
+    Last step completed in 00:00:00.8733
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.7983
+    Last step completed in 00:00:00.5591
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\sandcastle.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00.0680
+    Last step completed in 00:00:00.0340
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe - BuildTopics.proj]
-Build started 15.02.2017 20:28:42.
+Build started 15.02.2017 20:52:10.
 Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\BuildTopics.proj&quot; on node 1 (default targets).
 Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion=&quot;4.0&quot;. For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
 BuildTopics:
@@ -223,12 +239,12 @@ Done Building Project &quot;C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi
 
 Build succeeded.
 
-Time Elapsed 00:00:30.98
-    Last step completed in 00:00:31.4934
+Time Elapsed 00:00:34.06
+    Last step completed in 00:00:34.5560
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0140
+    Last step completed in 00:00:00.0200
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -273,7 +289,7 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyle
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\Output\Markdown\media\static.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\Output\Markdown\media\xna.gif
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\Users\SASCHA\Desktop\iota.lib.charp\IotaCSharpApi\Help\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.3672
+    Last step completed in 00:00:00.4121
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -290,15 +306,15 @@ Project file contains ToolsVersion=&quot;12.0&quot;. This toolset may be unknown
   Finished generating 451 topics
   Copying content to output folder...
   Finished copying 495 files
-    Last step completed in 00:00:11.1303
+    Last step completed in 00:00:12.0876
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.4677
+    Last step completed in 00:00:00.4902
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 15.02.2017 20:29:25.  Total time: 00:00:54.3099
+Build completed successfully at 15.02.2017 20:52:57.  Total time: 00:00:57.4113
 
 </buildStep>
 </shfbBuild>

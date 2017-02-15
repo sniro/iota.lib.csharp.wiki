@@ -1,0 +1,40 @@
+# FindTransactionsRequest Class
+ 
+
+This class represents the core api request 'FindTransactions'
+
+
+## Inheritance Hierarchy
+<a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="T_Iota_Lib_CSharp_Api_Core_IotaRequest">Iota.Lib.CSharp.Api.Core.IotaRequest</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Iota.Lib.CSharp.Api.Core.FindTransactionsRequest<br />
+**Namespace:**&nbsp;<a href="N_Iota_Lib_CSharp_Api_Core">Iota.Lib.CSharp.Api.Core</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.36845 (1.0.0.0)
+
+## Syntax
+
+**C#**<br />
+``` C#
+public class FindTransactionsRequest : IotaRequest
+```
+
+The FindTransactionsRequest type exposes the following members.
+
+
+## Constructors
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_Iota_Lib_CSharp_Api_Core_FindTransactionsRequest__ctor">FindTransactionsRequest</a></td><td>
+Initializes a new instance of the FindTransactionsRequest class.</td></tr></table>&nbsp;
+<a href="#findtransactionsrequest-class">Back to Top</a>
+
+## Properties
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Iota_Lib_CSharp_Api_Core_FindTransactionsRequest_Addresses">Addresses</a></td><td>
+Gets or sets the addresses.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Iota_Lib_CSharp_Api_Core_FindTransactionsRequest_Approvees">Approvees</a></td><td>
+Gets or sets the approvees.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Iota_Lib_CSharp_Api_Core_FindTransactionsRequest_Bundles">Bundles</a></td><td>
+Gets or sets the bundles.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Iota_Lib_CSharp_Api_Core_IotaRequest_Command">Command</a></td><td>
+Gets or sets the command.
+ (Inherited from <a href="T_Iota_Lib_CSharp_Api_Core_IotaRequest">IotaRequest</a>.)</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_Iota_Lib_CSharp_Api_Core_FindTransactionsRequest_Tags">Tags</a></td><td>
+Gets or sets the tags.</td></tr></table>&nbsp;
+<a href="#findtransactionsrequest-class">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="N_Iota_Lib_CSharp_Api_Core">Iota.Lib.CSharp.Api.Core Namespace</a><br />

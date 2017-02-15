@@ -3,7 +3,7 @@
 
 Normalizeds the bundle.
 
-**Namespace:**&nbsp;<a href="e87809d9-1d2a-db67-2002-439b07a03e73">Iota.Lib.CSharp.Api.Model</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.32086 (1.0.0.0)
+**Namespace:**&nbsp;<a href="e87809d9-1d2a-db67-2002-439b07a03e73">Iota.Lib.CSharp.Api.Model</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.36845 (1.0.0.0)
 
 ## Syntax
 

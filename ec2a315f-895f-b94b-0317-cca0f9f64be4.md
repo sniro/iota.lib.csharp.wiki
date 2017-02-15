@@ -3,7 +3,7 @@
 
 Creates an api object that uses the specified connection settings to connect to a node
 
-**Namespace:**&nbsp;<a href="4f262dfb-2ff3-54b0-b603-853603ab0f88">Iota.Lib.CSharp.Api</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.32086 (1.0.0.0)
+**Namespace:**&nbsp;<a href="4f262dfb-2ff3-54b0-b603-853603ab0f88">Iota.Lib.CSharp.Api</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.36845 (1.0.0.0)
 
 ## Syntax
 

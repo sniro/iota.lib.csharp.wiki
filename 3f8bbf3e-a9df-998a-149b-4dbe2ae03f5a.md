@@ -6,7 +6,7 @@ This class represents the response of <a href="7c7acf18-2339-4e65-dd52-4138759da
 
 ## Inheritance Hierarchy
 <a href="http://msdn2.microsoft.com/en-us/library/e5kfa45b" target="_blank">System.Object</a><br />&nbsp;&nbsp;<a href="cd0a8a3d-83e9-c9c3-76d9-1510847ea2cb">Iota.Lib.CSharp.Api.Core.IotaResponse</a><br />&nbsp;&nbsp;&nbsp;&nbsp;Iota.Lib.CSharp.Api.Core.GetTransactionsToApproveResponse<br />
-**Namespace:**&nbsp;<a href="1ed9a571-52e2-825e-1bf1-112d20ccbda7">Iota.Lib.CSharp.Api.Core</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.32086 (1.0.0.0)
+**Namespace:**&nbsp;<a href="1ed9a571-52e2-825e-1bf1-112d20ccbda7">Iota.Lib.CSharp.Api.Core</a><br />**Assembly:**&nbsp;IotaApi (in IotaApi.dll) Version: 0.9.0.36845 (1.0.0.0)
 
 ## Syntax
 
